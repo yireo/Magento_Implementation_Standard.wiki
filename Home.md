@@ -1,4 +1,3 @@
-# 
 ## Inofficial Magento Implementation Standards
 These pages are meant as an ongoing list of dos and donts when implementing Magento sites. By sharing this knowledge, this can not only lead to quality standards between developers, but it also gives input to merchants, hosters and implementors to guarantee quality.
 
