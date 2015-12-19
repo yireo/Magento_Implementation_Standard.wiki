@@ -13,3 +13,6 @@ Everbody is responsible for keeping these implementation standards high. For ins
 * Backend developer: Creating custom Magento modules
 * Extension developer: Creating reusable third party Magento modules
 * Hoster: Hosting the Magento environment
+
+### Work in progress
+* [Extensions](extensions.md)
