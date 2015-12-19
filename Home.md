@@ -18,5 +18,6 @@ Everbody is responsible for keeping these implementation standards high. For ins
 * [Merchant](merchant.md)
 * [Extensions](extensions.md)
 * [Implementing](implementing.md)
+* [Theming](theming.md)
 * [Hosting](hosting.md)
 * [Management](management.md)
