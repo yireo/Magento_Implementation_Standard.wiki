@@ -1,0 +1,5 @@
+# Welcome to the Magento Implemenation Standards
+These pages are meant as an ongoing list of dos and donts when implementing Magento sites. By sharing this knowledge, this can not only lead to quality standards between developers, but it also gives input to merchants, hosters and implementors to guarantee quality.
+
+### Everybody is responsible
+Everbody is responsible for keeping these implementation standards high. For instance, a Magento developer should always code according to the Magento Coding Standards. A hoster should allow installation of tools to check for this. A merchant should know about this as well, and request that all code is written with this coding standard in mind. Finally, an implementor should recommend these coding standards at all times - whether it is in the code written by their own developers or the code of third party extensions.
