@@ -6,3 +6,4 @@
 
 ## Advanced standards
 - Complex XML layout updates should be added by adding a Magento module to the theme that adds its own XML layout file, as to prevent cluttering `local.xml`.
+- JavaScript should be written using bare JS, jQuery (Magento 2) or Prototype (Magento 1).
