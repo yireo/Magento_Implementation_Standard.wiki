@@ -15,9 +15,9 @@ Everbody is responsible for keeping these implementation standards high. For ins
 * Hoster: Hosting the Magento environment
 
 ### Work in progress
-* [Merchant](merchant.md)
-* [Extensions](extensions.md)
-* [Implementing](implementing.md)
-* [Theming](theming.md)
-* [Hosting](hosting.md)
-* [Management](management.md)
+* [Merchant](merchant)
+* [Extensions](extensions)
+* [Implementing](implementing)
+* [Theming](theming)
+* [Hosting](hosting)
+* [Management](management)
